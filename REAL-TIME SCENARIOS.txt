@@ -1,0 +1,48 @@
+REAL-TIME SCENARIOS 
+
+1. Office Network – Blocking Telnet (Port 23)
+
+Your company uses SSH.
+Telnet is outdated, insecure, sends passwords in plain text.
+Firewall rule blocks port 23 so attackers can’t brute force it.
+
+Real world:
+Your firewall denied a hacker trying to connect through port 23 from a random IP.
+
+2. Home WiFi – Blocking Unused Ports
+
+Your router firewall blocks unwanted traffic by default.
+No one from outside the internet can enter your home network on random ports.
+
+Result:
+Your smart TV doesn’t get compromised because ports 80/445 were blocked.
+
+3. Data Center – Allow Only Needed Services
+
+Web server needs ports:
+
+80 (HTTP)
+
+443 (HTTPS)
+
+Firewall blocks everything else.
+
+Outcome:
+A botnet tries scanning port 22 → firewall drops it instantly.
+
+4. Stopping Malware
+
+Malware tries connecting to its command-and-control server on port 8080.
+Outbound rule blocks it.
+
+Outcome:
+Malware can’t phone home → attack fails.
+
+5. Preventing Lateral Movement
+
+Hacker enters one machine → tries to spread.
+Firewall between internal subnets stops them.
+
+Outcome:
+Infection stays isolated.
+Network survives.
